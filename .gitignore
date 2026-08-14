@@ -1,0 +1,13 @@
+# Local and generated files
+node_modules/
+dist/
+data/
+backups/
+*.sqlite
+*.sqlite-*
+.env
+.env.*
+!.env.example
+.DS_Store
+.vscode/
+.idea/
